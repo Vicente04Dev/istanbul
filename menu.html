@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu – Restaurante Istanbul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="menu-body" style="background:var(--cream)">
+
+<div class="ribbon">
+  <span class="ribbon-dot"></span>
+  🍕 Faça o seu pedido no restaurante &nbsp;·&nbsp; <strong>Av. 21 de Janeiro, Luanda</strong> &nbsp;·&nbsp; Aberto todos os dias
+  <span class="ribbon-dot"></span>
+</div>
+
+<nav id="navbar">
+  <div class="nav-progress" id="navProgress"></div>
+  <a href="index.html" class="nav-logo">Istan<span>bul</span></a>
+  <ul class="nav-links">
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="menu.html" class="active-link">Menu</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="contacto.html" class="nav-cta">Localização</a></li>
+  </ul>
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-logo">Istan<span>bul</span></div>
+  <a href="sobre.html" onclick="closeMobile()">Sobre</a>
+  <a href="menu.html" onclick="closeMobile()">Menu</a>
+  <a href="galeria.html" onclick="closeMobile()">Galeria</a>
+  <a href="contacto.html" onclick="closeMobile()">Contacto</a>
+  <div class="mobile-menu-cta-wrap">
+    <a href="contacto.html" class="mobile-menu-cta" onclick="closeMobile()">📍 Localização</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('images/background.jpeg')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <span class="page-hero-tag">Restaurante Istanbul</span>
+    <h1>O Nosso <span>Menu</span></h1>
+    <p class="breadcrumb"><a href="index.html">Início</a><span>/</span>Menu</p>
+  </div>
+</div>
+
+<!-- MENU STICKY TABS -->
+<div class="menu-sticky-nav" id="menuSticky">
+  <div class="menu-tabs-inner">
+    <button class="menu-tab active" onclick="showCat('pizzas',this)">🍕 Pizzas</button>
+    <button class="menu-tab" onclick="showCat('carnes',this)">🥩 Carnes</button>
+    <button class="menu-tab" onclick="showCat('grelhados',this)">🔥 Grelhados</button>
+    <button class="menu-tab" onclick="showCat('kebab',this)">🌯 Kebab</button>
+    <button class="menu-tab" onclick="showCat('acomp',this)">🍟 Acompanhamentos</button>
+    <button class="menu-tab" onclick="showCat('sobremesas',this)">🍮 Sobremesas</button>
+    <button class="menu-tab" onclick="showCat('bebidas',this)">🥤 Bebidas</button>
+  </div>
+</div>
+
+<!-- PIZZAS -->
+<div class="menu-category active" id="cat-pizzas">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Forno de Pedra</span>
+      <h2 class="section-title">Pizzas & <span class="gold">Pide</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+      <p class="section-desc">Da clássica italiana à autêntica pide turca, todas preparadas com massa fresca e ingredientes selecionados.</p>
+    </div>
+    <div class="subcategory-title">Pizzas Clássicas</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap">
+          <img src="images/Pizza%20margarita.jpg" alt="Pizza Margherita" loading="lazy">
+          <div class="menu-card-badge">⭐ Mais Pedida</div>
+        </div>
+        <div class="menu-card-body">
+          <h3>Pizza Margherita</h3>
+          <p>Molho de tomate, queijo mozzarella fresco e manjericão. A clássica italiana no coração de Luanda.</p>
+          <div class="menu-card-footer">
+            <div class="price-variants">
+              <div class="price-row"><span class="var-name">Pequena (25cm)</span><span class="var-price">3.500 Kz</span></div>
+              <div class="price-row"><span class="var-name">Média (32cm)</span><span class="var-price">5.500 Kz</span></div>
+              <div class="price-row"><span class="var-name">Grande (40cm)</span><span class="var-price">7.500 Kz</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap">
+          <img src="images/Pizza%20pepperoni.jpg" alt="Pizza Pepperoni" loading="lazy">
+          <div class="menu-card-badge">🌶️ Picante</div>
+        </div>
+        <div class="menu-card-body">
+          <h3>Pizza Pepperoni</h3>
+          <p>Generosa camada de pepperoni fatiado, queijo derretido e molho de tomate especial da casa.</p>
+          <div class="menu-card-footer">
+            <div class="price-variants">
+              <div class="price-row"><span class="var-name">Pequena</span><span class="var-price">4.000 Kz</span></div>
+              <div class="price-row"><span class="var-name">Média</span><span class="var-price">6.000 Kz</span></div>
+              <div class="price-row"><span class="var-name">Grande</span><span class="var-price">8.500 Kz</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap">
+          <img src="images/Pizza%20Quatro%20Queijos.jpg" alt="Pizza Quatro Queijos" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Pizza Quatro Queijos</h3>
+          <p>Mozzarella, gorgonzola, parmesão e emmental sobre molho branco cremoso. Pura indulgência.</p>
+          <div class="menu-card-footer">
+            <div class="price-variants">
+              <div class="price-row"><span class="var-name">Pequena</span><span class="var-price">4.500 Kz</span></div>
+              <div class="price-row"><span class="var-name">Média</span><span class="var-price">6.500 Kz</span></div>
+              <div class="price-row"><span class="var-name">Grande</span><span class="var-price">9.000 Kz</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap">
+          <img src="images/Pizza%20Frango%20Especial.jpg" alt="Pizza Frango Especial" loading="lazy">
+        </div>
+        <div class="menu-card-body">
+          <h3>Pizza Frango Especial</h3>
+          <p>Frango grelhado desfiado, cogumelos, pimentão e azeitonas pretas com molho da casa.</p>
+          <div class="menu-card-footer">
+            <div class="price-variants">
+              <div class="price-row"><span class="var-name">Pequena</span><span class="var-price">4.200 Kz</span></div>
+              <div class="price-row"><span class="var-name">Média</span><span class="var-price">6.200 Kz</span></div>
+              <div class="price-row"><span class="var-name">Grande</span><span class="var-price">8.800 Kz</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="subcategory-title">Pizzas Turcas (Pide)</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/1.jpeg" alt="Pide de Carne" loading="lazy"><div class="menu-card-badge">🇹🇷 Turco</div></div>
+        <div class="menu-card-body"><h3>Pide de Carne (Kiymali)</h3><p>Massa pide tradicional turca recheada com carne picada temperada com cebola, tomate e especiarias.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>5.000</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/2.jpeg" alt="Pide de Queijo" loading="lazy"><div class="menu-card-badge">🇹🇷 Turco</div></div>
+        <div class="menu-card-body"><h3>Pide de Queijo (Peynirli)</h3><p>Massa pide recheada com queijo branco turco e ovos caipiras. Simples e delicioso.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>4.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/3.jpeg" alt="Pide Misto" loading="lazy"><div class="menu-card-badge">🇹🇷 Especial</div></div>
+        <div class="menu-card-body"><h3>Pide Misto (Karisik)</h3><p>A melhor combinação: carne, queijo e ovo sobre a tradicional massa pide turca.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>6.000</span></div></div>
+      </div>
+    </div>
+    <div class="subcategory-title">Lahmacun</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/4.jpeg" alt="Lahmacun Clássico" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Lahmacun Clássico</h3><p>Pizza turca fina com recheio de carne picada, vegetais frescos e molho de limão. Servido com salada.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>3.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/5.jpeg" alt="Lahmacun Picante" loading="lazy"><div class="menu-card-badge">🌶️ Picante</div></div>
+        <div class="menu-card-body"><h3>Lahmacun Picante</h3><p>Versão apimentada do lahmacun com pimenta turca, carne e vegetais aromáticos.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>3.800</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CARNES -->
+<div class="menu-category" id="cat-carnes">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Pratos Principais</span>
+      <h2 class="section-title">Pratos de <span class="gold">Carne</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+      <p class="section-desc">Carnes selecionadas, temperadas com especiarias turcas e preparadas com técnicas tradicionais.</p>
+    </div>
+    <div class="subcategory-title">Pratos de Carne</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/6.jpeg" alt="Iskender Kebab" loading="lazy"><div class="menu-card-badge">⭐ Especial</div></div>
+        <div class="menu-card-body"><h3>Iskender Kebab</h3><p>Carne de novilho fatiada sobre pão pide com molho de tomate, manteiga derretida e iogurte.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>7.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/7.jpeg" alt="Frango no Forno" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Frango no Forno Turco</h3><p>Frango temperado com especiarias turcas assado lentamente no forno. Servido com arroz pilav.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>6.000</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/8.jpeg" alt="Bife Turco" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Bife Turco (Dana Biftek)</h3><p>Bife de novilho grelhado com manteiga de ervas, servido com batatas salteadas e salada.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">200g</span><span class="var-price">8.000 Kz</span></div><div class="price-row"><span class="var-name">300g</span><span class="var-price">11.000 Kz</span></div></div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/9.jpeg" alt="Frango Kofta" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Mezgit (Frango Kofta)</h3><p>Almondegas de frango com ervas frescas, cebola e especiarias, grelhadas na brasa.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>5.500</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- GRELHADOS -->
+<div class="menu-category" id="cat-grelhados">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Na Brasa</span>
+      <h2 class="section-title">Grelhados & <span class="gold">Churrascos</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+      <p class="section-desc">Grelhados na brasa com marinadas turcas, concentrando os sabores mais intensos e autênticos.</p>
+    </div>
+    <div class="subcategory-title">Grelhados & Churrascos</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/10.jpeg" alt="Churrasco Misto" loading="lazy"><div class="menu-card-badge">⭐ Top</div></div>
+        <div class="menu-card-body"><h3>Churrasco Misto Istanbul</h3><p>Espetada de novilho, frango, kofta e legumes grelhados. Acompanha arroz e salada mista.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>9.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/11.jpeg" alt="Espetada de Novilho" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Espetada de Novilho (Sis Kebab)</h3><p>Cubos de novilho marinados em especiarias turcas grelhados em espeto. Servido com bulgur.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>7.000</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/12.jpeg" alt="Espetada de Frango" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Espetada de Frango (Tavuk Sis)</h3><p>Frango suculento marinado em iogurte e especiarias, grelhado em espeto de madeira.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>5.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/13.jpeg" alt="Costela Grelhada" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Costela Grelhada</h3><p>Costela de bovino marinada com molho turco especial, grelhada lentamente. Imbatível.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>10.000</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- KEBAB -->
+<div class="menu-category" id="cat-kebab">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Tradição Turca</span>
+      <h2 class="section-title">Kebabs & <span class="gold">Wraps</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+      <p class="section-desc">Os kebabs mais autênticos de Luanda, preparados com carne marinada e servidos com molhos tradicionais.</p>
+    </div>
+    <div class="subcategory-title">Kebabs & Wraps</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/14.jpeg" alt="Döner Kebab" loading="lazy"><div class="menu-card-badge">🇹🇷 Clássico</div></div>
+        <div class="menu-card-body"><h3>Döner Kebab</h3><p>Carne de novilho assada lentamente, fatiada e servida em pão turco com molho e salada.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>4.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/15.jpeg" alt="Kebab de Frango" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Kebab de Frango</h3><p>Frango döner fatiado em wrap de pão pita com vegetais frescos e molho de iogurte.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>4.000</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/16.jpeg" alt="Kebab Misto" loading="lazy"><div class="menu-card-badge">⭐ Especial</div></div>
+        <div class="menu-card-body"><h3>Kebab Misto Istanbul</h3><p>O melhor dos dois mundos: novilho e frango döner com nosso molho secreto. Imperdível.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>5.000</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/pranjall-kumar-DgY-LbtESNw-unsplash.jpg" alt="Dürüm Kebab" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Dürüm Kebab</h3><p>Carne grelhada enrolada em lavaş (pão fino turco) com salada e molho de pimenta.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>4.200</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ACOMPANHAMENTOS -->
+<div class="menu-category" id="cat-acomp">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Entradas & Sides</span>
+      <h2 class="section-title">Entradas & <span class="gold">Acompanhamentos</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+    </div>
+    <div class="subcategory-title">Entradas</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-card-img-placeholder g2"><span>🥗</span></div><div class="menu-card-body"><h3>Salada Turca (Çoban Salatasi)</h3><p>Tomate, pepino, cebola, pimentão verde e azeitonas com molho de limão e azeite.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>2.500</span></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g3"><span>🧆</span></div><div class="menu-card-body"><h3>Falafel (4 unidades)</h3><p>Bolinhos de grão-de-bico fritos com ervas, servidos com molho tahini e pão pita.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>3.000</span></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g1"><span>🥙</span></div><div class="menu-card-body"><h3>Hummus com Pão Pita</h3><p>Pasta cremosa de grão-de-bico com tahini, alho e azeite virgem extra. Tradicional.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>2.800</span></div></div></div>
+    </div>
+    <div class="subcategory-title">Acompanhamentos</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-card-img-placeholder g4"><span>🍟</span></div><div class="menu-card-body"><h3>Batata Frita</h3><p>Batatas fritas crocantes temperadas com sal e especiarias. Porção generosa.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">Pequena</span><span class="var-price">1.500 Kz</span></div><div class="price-row"><span class="var-name">Grande</span><span class="var-price">2.500 Kz</span></div></div></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g2"><span>🍚</span></div><div class="menu-card-body"><h3>Arroz Turco (Pilav)</h3><p>Arroz de sêmola com manteiga e especiarias turcas. O acompanhamento perfeito.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>1.800</span></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g5"><span>🫘</span></div><div class="menu-card-body"><h3>Feijão Turco (Kuru Fasulye)</h3><p>Feijão branco cozinhado com tomate e especiarias, prato tradicional turco.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>2.000</span></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g1"><span>🫓</span></div><div class="menu-card-body"><h3>Pão Pita (2 unid.)</h3><p>Pão pita artesanal aquecido, perfeito para acompanhar qualquer prato.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>1.000</span></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- SOBREMESAS -->
+<div class="menu-category" id="cat-sobremesas">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Doçaria Turca</span>
+      <h2 class="section-title">Doces & <span class="gold">Sobremesas</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+      <p class="section-desc">A pastelaria turca é mundialmente famosa. Termine a sua refeição com uma nota doce e inesquecível.</p>
+    </div>
+    <div class="subcategory-title">Doces & Sobremesas</div>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/17.jpeg" alt="Baklava" loading="lazy"><div class="menu-card-badge">🇹🇷 Turco</div></div>
+        <div class="menu-card-body"><h3>Baklava</h3><p>O doce turco mais famoso do mundo: massa filo em camadas com pistáchio e mel aromático.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">Porção (3 pcs)</span><span class="var-price">2.500 Kz</span></div><div class="price-row"><span class="var-name">Porção (6 pcs)</span><span class="var-price">4.500 Kz</span></div></div></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/18.jpeg" alt="Künefe" loading="lazy"><div class="menu-card-badge">⭐ Favorito</div></div>
+        <div class="menu-card-body"><h3>Künefe</h3><p>Sobremesa turca com queijo derretido e massa fio de ovos, banhada em calda de açúcar.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>3.500</span></div></div>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-img-wrap"><img src="images/19.jpeg" alt="Gelado Turco" loading="lazy"></div>
+        <div class="menu-card-body"><h3>Gelado Turco (Dondurma)</h3><p>O famoso gelado elástico turco com pistáchio. Uma experiência única e divertida.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>2.000</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BEBIDAS -->
+<div class="menu-category" id="cat-bebidas">
+  <div class="menu-section-wrap">
+    <div class="section-header" style="margin-bottom:44px">
+      <span class="section-tag">Para Beber</span>
+      <h2 class="section-title">Bebidas & <span class="gold">Infusões</span></h2>
+      <div class="section-divider"><div class="dot"></div></div>
+    </div>
+    <div class="subcategory-title">Refrigerantes & Sumos</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-card-img-placeholder g4"><span>🥤</span></div><div class="menu-card-body"><h3>Refrigerantes</h3><p>Coca-Cola, Fanta Laranja, Fanta Limão, Sprite. Lata ou garrafa.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">Lata 33cl</span><span class="var-price">800 Kz</span></div><div class="price-row"><span class="var-name">Garrafa 50cl</span><span class="var-price">1.200 Kz</span></div><div class="price-row"><span class="var-name">Garrafa 1,5L</span><span class="var-price">1.800 Kz</span></div></div></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g3"><span>🍊</span></div><div class="menu-card-body"><h3>Sumos Naturais</h3><p>Laranja, manga, maracujá, abacaxi. Espremidos na hora. Frescos e deliciosos.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">Copo (350ml)</span><span class="var-price">1.500 Kz</span></div><div class="price-row"><span class="var-name">Jarro (1L)</span><span class="var-price">3.500 Kz</span></div></div></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g2"><span>💧</span></div><div class="menu-card-body"><h3>Água Gaseificada</h3><p>Água mineral gaseificada. Refrescante e leve, perfeita para acompanhar qualquer prato.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">33cl</span><span class="var-price">700 Kz</span></div><div class="price-row"><span class="var-name">50cl</span><span class="var-price">1.000 Kz</span></div></div></div></div></div>
+    </div>
+    <div class="subcategory-title">Bebidas Turcas</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-card-img-placeholder g1"><span>🍵</span></div><div class="menu-card-badge">🇹🇷 Turco</div><div class="menu-card-body"><h3>Chá Turco (Çay)</h3><p>Chá preto turco servido em copo de vidro tradicional, forte e aromático. Cultura pura.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>1.000</span></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g2"><span>☕</span></div><div class="menu-card-body"><h3>Café Turco (Türk Kahvesi)</h3><p>Café moído finamente, cozido na cezve com ou sem açúcar. Experiência autêntica.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>1.200</span></div></div></div>
+      <div class="menu-card"><div class="menu-card-img-placeholder g5"><span>🥛</span></div><div class="menu-card-badge">🇹🇷 Especial</div><div class="menu-card-body"><h3>Ayran</h3><p>Bebida tradicional turca de iogurte batido com água e sal. Refrescante e saudável.</p><div class="menu-card-footer"><span class="price"><sup>Kz </sup>1.000</span></div></div></div>
+    </div>
+    <div class="subcategory-title">Água</div>
+    <div class="menu-grid">
+      <div class="menu-card"><div class="menu-card-img-placeholder g4"><span>🫧</span></div><div class="menu-card-body"><h3>Água Mineral Natural</h3><p>Água mineral sem gás, leve e refrescante.</p><div class="menu-card-footer"><div class="price-variants"><div class="price-row"><span class="var-name">33cl</span><span class="var-price">500 Kz</span></div><div class="price-row"><span class="var-name">50cl</span><span class="var-price">800 Kz</span></div><div class="price-row"><span class="var-name">1,5L</span><span class="var-price">1.200 Kz</span></div></div></div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">Istan<span>bul</span></a>
+      <p>O melhor da gastronomia turca em Luanda. Pizzas artesanais, kebabs, grelhados e muito mais.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">ig</a>
+        <a href="https://wa.me/244900000000" class="social-btn">✆</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#" onclick="showCat('pizzas',document.querySelectorAll('.menu-tab')[0]);return false;">Pizzas & Pide</a></li>
+        <li><a href="#" onclick="showCat('carnes',document.querySelectorAll('.menu-tab')[1]);return false;">Carnes</a></li>
+        <li><a href="#" onclick="showCat('grelhados',document.querySelectorAll('.menu-tab')[2]);return false;">Grelhados</a></li>
+        <li><a href="#" onclick="showCat('kebab',document.querySelectorAll('.menu-tab')[3]);return false;">Kebab</a></li>
+        <li><a href="#" onclick="showCat('sobremesas',document.querySelectorAll('.menu-tab')[5]);return false;">Sobremesas</a></li>
+        <li><a href="#" onclick="showCat('bebidas',document.querySelectorAll('.menu-tab')[6]);return false;">Bebidas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Restaurante</h4>
+      <ul>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html">Localização</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+244900000000">+244 900 000 000</a></li>
+        <li><a href="https://wa.me/244900000000" target="_blank">WhatsApp</a></li>
+        <li><a href="contacto.html">Av. 21 de Janeiro, Luanda</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <p>© 2025 Restaurante <span class="gold">Istanbul</span>. Todos os direitos reservados.</p>
+    <p>🇹🇷 Gastronomia Turca · 🇦🇴 Luanda, Angola</p>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">▲</button>
+
+<script>
+const burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu'),overlay=document.getElementById('mobileOverlay');
+burger.addEventListener('click',()=>{const o=mobileMenu.classList.toggle('open');overlay.classList.toggle('open',o);burger.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';});
+function closeMobile(){mobileMenu.classList.remove('open');overlay.classList.remove('open');burger.classList.remove('open');document.body.style.overflow='';}
+
+function showCat(cat,btn){
+  document.querySelectorAll('.menu-category').forEach(c=>c.classList.remove('active'));
+  document.querySelectorAll('.menu-tab').forEach(t=>t.classList.remove('active'));
+  document.getElementById('cat-'+cat).classList.add('active');
+  if(btn)btn.classList.add('active');
+  document.getElementById('menuSticky').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+let lastY=0;
+const navbar=document.getElementById('navbar'),progressBar=document.getElementById('navProgress'),backTop=document.getElementById('back-top');
+window.addEventListener('scroll',()=>{const y=window.scrollY,total=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(y/total*100)+'%';if(y>lastY&&y>100)navbar.classList.add('hidden-nav');else navbar.classList.remove('hidden-nav');lastY=y;backTop.classList.toggle('visible',y>400);},{passive:true});
+
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.1});
+document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobile();});
+
+// Open specific category from URL param
+const params=new URLSearchParams(window.location.search);
+const catParam=params.get('cat');
+if(catParam){const cats=['pizzas','carnes','grelhados','kebab','acomp','sobremesas','bebidas'];const idx=cats.indexOf(catParam);if(idx!==-1)showCat(catParam,document.querySelectorAll('.menu-tab')[idx]);}
+</script>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contacto – Restaurante Istanbul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="contact-body">
+
+<div class="ribbon">
+  <span class="ribbon-dot"></span>
+  🍕 Faça o seu pedido no restaurante &nbsp;·&nbsp; <strong>Av. 21 de Janeiro, Luanda</strong> &nbsp;·&nbsp; Aberto todos os dias
+  <span class="ribbon-dot"></span>
+</div>
+
+<nav id="navbar">
+  <div class="nav-progress" id="navProgress"></div>
+  <a href="index.html" class="nav-logo">Istan<span>bul</span></a>
+  <ul class="nav-links">
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="contacto.html" class="active-link">Contacto</a></li>
+    <li><a href="contacto.html" class="nav-cta">Localização</a></li>
+  </ul>
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-logo">Istan<span>bul</span></div>
+  <a href="sobre.html" onclick="closeMobile()">Sobre</a>
+  <a href="menu.html" onclick="closeMobile()">Menu</a>
+  <a href="galeria.html" onclick="closeMobile()">Galeria</a>
+  <a href="contacto.html" onclick="closeMobile()">Contacto</a>
+  <div class="mobile-menu-cta-wrap">
+    <a href="contacto.html" class="mobile-menu-cta" onclick="closeMobile()">📍 Localização</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('images/background2.jpeg')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <span class="page-hero-tag">Restaurante Istanbul</span>
+    <h1>Fale <span>Connosco</span></h1>
+    <p class="breadcrumb"><a href="index.html">Início</a><span>/</span>Contacto</p>
+  </div>
+</div>
+
+<!-- CONTACTO SECTION -->
+<section id="contacto" style="background:var(--cream);padding:100px 5%;">
+  <div class="section-header">
+    <span class="section-tag">Encontre-nos</span>
+    <h2 class="section-title">Visite-nos em <span class="gold">Luanda</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">Estamos prontos para recebê-lo e oferecer a melhor experiência gastronómica turca da cidade.</p>
+  </div>
+
+  <div class="contact-layout">
+    <!-- COLUNA ESQUERDA: INFO -->
+    <div class="contact-info-block">
+      <h3>Informações de Contacto</h3>
+
+      <div class="contact-item fade-up">
+        <div class="contact-icon">📍</div>
+        <div class="contact-item-text">
+          <strong>Localização</strong>
+          <p>Av. 21 de Janeiro, Luanda<br>Angola</p>
+        </div>
+      </div>
+
+      <div class="contact-item fade-up">
+        <div class="contact-icon">📞</div>
+        <div class="contact-item-text">
+          <strong>Telefone</strong>
+          <a href="tel:+244900000000">+244 900 000 000</a>
+        </div>
+      </div>
+
+      <div class="contact-item fade-up">
+        <div class="contact-icon">💬</div>
+        <div class="contact-item-text">
+          <strong>WhatsApp</strong>
+          <a href="https://wa.me/244900000000" target="_blank">+244 900 000 000</a>
+          <span style="font-size:.78rem;color:var(--muted);margin-top:3px;display:block">Resposta rápida via mensagem</span>
+        </div>
+      </div>
+
+      <div class="contact-item fade-up">
+        <div class="contact-icon">📧</div>
+        <div class="contact-item-text">
+          <strong>Email</strong>
+          <a href="mailto:geral@restaurante-istanbul.ao">geral@restaurante-istanbul.ao</a>
+        </div>
+      </div>
+
+      <div class="hours-card fade-up">
+        <h4>Horário de Funcionamento</h4>
+        <div class="hours-row"><span class="day">Segunda – Sexta</span><span class="time">11h00 – 23h00</span></div>
+        <div class="hours-row"><span class="day">Sábado</span><span class="time">11h00 – 00h00</span></div>
+        <div class="hours-row"><span class="day">Domingo</span><span class="time">12h00 – 23h00</span></div>
+        <div class="hours-row"><span class="day" style="color:var(--crimson-dark);font-weight:700">Feriados</span><span class="time">12h00 – 23h00</span></div>
+      </div>
+    </div>
+
+    <!-- COLUNA DIREITA: MAPA + OUTROS -->
+    <div class="fade-up">
+      <div class="map-placeholder">
+        <div class="map-icon">🗺️</div>
+        <p>Av. 21 de Janeiro · Luanda, Angola</p>
+        <a href="https://maps.google.com/?q=Av.+21+de+Janeiro+Luanda+Angola" target="_blank">Abrir no Google Maps →</a>
+      </div>
+
+      <div class="quote-card">
+        <blockquote>"Não fazemos entregas ao domicílio — venha até nós e viva a experiência completa do Restaurante Istanbul. Um ambiente acolhedor, sabores autênticos e hospitalidade turca esperam por si."</blockquote>
+        <cite>— Restaurante Istanbul, Luanda</cite>
+      </div>
+
+      <div class="social-section">
+        <p>Siga-nos nas redes sociais</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><span>f</span> Facebook</a>
+          <a href="#" class="social-link"><span>📷</span> Instagram</a>
+          <a href="https://wa.me/244900000000" target="_blank" class="social-link"><span>💬</span> WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP DE FOTOS DO ESPAÇO -->
+<div class="espaco-strip">
+  <div class="espaco-strip-item"><img src="images/espa%C3%A7o.jpeg" alt="Interior do Restaurante" loading="lazy"></div>
+  <div class="espaco-strip-item"><img src="images/espa%C3%A7o2.jpeg" alt="Salão do Restaurante" loading="lazy"></div>
+  <div class="espaco-strip-item"><img src="images/espa%C3%A7o3.jpeg" alt="Mesas do Restaurante" loading="lazy"></div>
+  <div class="espaco-strip-item"><img src="images/espa%C3%A7o4.jpeg" alt="Decoração do Restaurante" loading="lazy"></div>
+</div>
+
+<!-- CTA FINAL -->
+<section class="contact-cta-section">
+  <span>Pronto para visitar?</span>
+  <h2>Venha Provar a Autêntica<br><span>Gastronomia Turca</span></h2>
+  <p>Av. 21 de Janeiro, Luanda · Aberto todos os dias</p>
+  <div class="contact-cta-buttons">
+    <a href="menu.html" class="btn-primary">Ver o Menu &nbsp;→</a>
+    <a href="galeria.html" class="btn-outline">Ver Galeria</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">Istan<span>bul</span></a>
+      <p>O melhor da gastronomia turca em Luanda. Pizzas artesanais, kebabs, grelhados e muito mais.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">ig</a>
+        <a href="https://wa.me/244900000000" class="social-btn">✆</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="menu.html">Pizzas & Pide</a></li>
+        <li><a href="menu.html">Carnes</a></li>
+        <li><a href="menu.html">Grelhados</a></li>
+        <li><a href="menu.html">Kebab</a></li>
+        <li><a href="menu.html">Sobremesas</a></li>
+        <li><a href="menu.html">Bebidas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Restaurante</h4>
+      <ul>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html">Horário</a></li>
+        <li><a href="contacto.html">Localização</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+244900000000">+244 900 000 000</a></li>
+        <li><a href="https://wa.me/244900000000" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:geral@restaurante-istanbul.ao">Email</a></li>
+        <li><a href="contacto.html">Av. 21 de Janeiro, Luanda</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <p>© 2025 Restaurante <span class="gold">Istanbul</span>. Todos os direitos reservados.</p>
+    <p>🇹🇷 Gastronomia Turca · 🇦🇴 Luanda, Angola</p>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">▲</button>
+
+<script>
+const burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu'),overlay=document.getElementById('mobileOverlay');
+burger.addEventListener('click',()=>{const o=mobileMenu.classList.toggle('open');overlay.classList.toggle('open',o);burger.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';});
+function closeMobile(){mobileMenu.classList.remove('open');overlay.classList.remove('open');burger.classList.remove('open');document.body.style.overflow='';}
+
+let lastY=0;
+const navbar=document.getElementById('navbar'),progressBar=document.getElementById('navProgress'),backTop=document.getElementById('back-top');
+window.addEventListener('scroll',()=>{const y=window.scrollY,total=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(y/total*100)+'%';if(y>lastY&&y>100)navbar.classList.add('hidden-nav');else navbar.classList.remove('hidden-nav');lastY=y;backTop.classList.toggle('visible',y>400);},{passive:true});
+
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobile();});
+</script>
+</body>
+</html>

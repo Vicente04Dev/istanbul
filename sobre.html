@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sobre Nós – Restaurante Istanbul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ribbon">
+  <span class="ribbon-dot"></span>
+  🍕 Faça o seu pedido no restaurante &nbsp;·&nbsp; <strong>Av. 21 de Janeiro, Luanda</strong> &nbsp;·&nbsp; Aberto todos os dias
+  <span class="ribbon-dot"></span>
+</div>
+
+<nav id="navbar">
+  <div class="nav-progress" id="navProgress"></div>
+  <a href="index.html" class="nav-logo">Istan<span>bul</span></a>
+  <ul class="nav-links">
+    <li><a href="sobre.html" class="active-link">Sobre</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="contacto.html" class="nav-cta">Localização</a></li>
+  </ul>
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-logo">Istan<span>bul</span></div>
+  <a href="sobre.html" onclick="closeMobile()">Sobre</a>
+  <a href="menu.html" onclick="closeMobile()">Menu</a>
+  <a href="galeria.html" onclick="closeMobile()">Galeria</a>
+  <a href="contacto.html" onclick="closeMobile()">Contacto</a>
+  <div class="mobile-menu-cta-wrap">
+    <a href="contacto.html" class="mobile-menu-cta" onclick="closeMobile()">📍 Localização</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('images/espa%C3%A7o.jpeg')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <span class="page-hero-tag">Restaurante Istanbul</span>
+    <h1>Sobre <span>Nós</span></h1>
+    <p class="breadcrumb"><a href="index.html">Início</a><span>/</span>Sobre</p>
+  </div>
+</div>
+
+<!-- HISTÓRIA / STORY -->
+<section class="story-section">
+  <div class="story-grid">
+    <div class="story-text-block fade-up">
+      <h3>A Nossa <span>História</span></h3>
+      <p>O Restaurante Istanbul nasceu do sonho de trazer para Luanda os sabores autênticos da culinária turca. Fundado com paixão pela gastronomia e pela rica cultura da Turquia, o nosso espaço é uma celebração de tradições com séculos de história.</p>
+      <p>Cada prato que preparamos é uma homenagem às receitas originais de Istanbul — a cidade que inspirou o nosso nome — combinando especiarias cuidadosamente selecionadas com os melhores ingredientes frescos disponíveis em Angola.</p>
+      <blockquote class="story-quote">
+        "A nossa missão é simples: servir comida turca autêntica com hospitalidade genuína, fazendo de cada visita uma memória inesquecível."
+      </blockquote>
+      <p>Desde as nossas pizzas artesanais e pides tradicionais até aos grelhados e kebabs preparados na brasa, cada detalhe reflete o nosso compromisso com a qualidade e a autenticidade.</p>
+      <div style="margin-top:32px">
+        <a href="menu.html" class="btn-primary">Descobrir o Menu &nbsp;→</a>
+      </div>
+    </div>
+    <div class="story-img-block fade-up">
+      <img src="images/espa%C3%A7o2.jpeg" alt="Interior do Restaurante Istanbul" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- VALORES -->
+<section class="valores-section dark-section" style="background:var(--dark3);position:relative;overflow:hidden;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 30% 50%,rgba(200,16,46,.07) 0%,transparent 70%);pointer-events:none;"></div>
+  <div class="section-header">
+    <span class="section-tag">Filosofia</span>
+    <h2 class="section-title">Os Nossos <span class="gold">Valores</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">Guiamo-nos por princípios que garantem a melhor experiência a cada visita.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🌿</div>
+      <h3>Ingredientes Frescos</h3>
+      <p>Selecionamos diariamente os melhores ingredientes para garantir sabor e qualidade em cada prato.</p>
+    </div>
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🇹🇷</div>
+      <h3>Autenticidade Turca</h3>
+      <p>Receitas e técnicas tradicionais que preservam o sabor genuíno da gastronomia de Istanbul.</p>
+    </div>
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🤝</div>
+      <h3>Hospitalidade</h3>
+      <p>A hospitalidade turca é parte da nossa cultura — cada cliente é tratado como um convidado especial.</p>
+    </div>
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">✨</div>
+      <h3>Excelência</h3>
+      <p>O compromisso com a excelência guia cada detalhe, do preparo dos pratos ao ambiente do espaço.</p>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE NOS DEFINE -->
+<section style="background:var(--off-white);padding:100px 5%;">
+  <div class="section-header">
+    <span class="section-tag">Gastronomia</span>
+    <h2 class="section-title">O Que Nos <span class="gold">Define</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">Uma seleção que viaja entre a tradição turca e o gosto angolano, criando uma experiência única.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;max-width:1100px;margin:0 auto;">
+    <div class="testimonial-card fade-up" style="text-align:center;">
+      <div style="font-size:3rem;margin-bottom:16px;">🍕</div>
+      <h3 style="font-family:'Cinzel Decorative',serif;font-size:.9rem;color:var(--dark);letter-spacing:2px;margin-bottom:12px;">Pizzas Artesanais</h3>
+      <p style="font-size:.88rem;color:var(--muted);line-height:1.75;">Massa fresca preparada diariamente, ingredientes premium e o toque especial do nosso forno. Da Margherita clássica ao Frango Especial da casa.</p>
+    </div>
+    <div class="testimonial-card fade-up" style="text-align:center;">
+      <div style="font-size:3rem;margin-bottom:16px;">🌯</div>
+      <h3 style="font-family:'Cinzel Decorative',serif;font-size:.9rem;color:var(--dark);letter-spacing:2px;margin-bottom:12px;">Kebabs Tradicionais</h3>
+      <p style="font-size:.88rem;color:var(--muted);line-height:1.75;">Döner, Sis e Dürüm preparados com carne marinada em especiarias turcas. A autenticidade de Istanbul servida em cada wrap.</p>
+    </div>
+    <div class="testimonial-card fade-up" style="text-align:center;">
+      <div style="font-size:3rem;margin-bottom:16px;">🔥</div>
+      <h3 style="font-family:'Cinzel Decorative',serif;font-size:.9rem;color:var(--dark);letter-spacing:2px;margin-bottom:12px;">Grelhados na Brasa</h3>
+      <p style="font-size:.88rem;color:var(--muted);line-height:1.75;">Espetadas, costelas e churrascos grelhados lentamente. Sabores intensos e técnicas turcas que fazem a diferença no prato.</p>
+    </div>
+    <div class="testimonial-card fade-up" style="text-align:center;">
+      <div style="font-size:3rem;margin-bottom:16px;">🍯</div>
+      <h3 style="font-family:'Cinzel Decorative',serif;font-size:.9rem;color:var(--dark);letter-spacing:2px;margin-bottom:12px;">Doces Turcos</h3>
+      <p style="font-size:.88rem;color:var(--muted);line-height:1.75;">Baklava com mel e pistáchio, Künefe e o famoso Dondurma. Uma viagem doce ao coração da pastelaria turca.</p>
+    </div>
+  </div>
+</section>
+
+<!-- O NOSSO ESPAÇO -->
+<section style="background:var(--dark2);padding:100px 5%;" class="dark-section">
+  <div class="section-header">
+    <span class="section-tag">O Nosso Espaço</span>
+    <h2 class="section-title">Um Ambiente <span class="gold">Acolhedor</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">Decoração inspirada na cultura turca, criando uma atmosfera única e confortável no coração de Luanda.</p>
+  </div>
+  <div class="espaco-4-grid">
+    <div class="espaco-4-item"><img src="images/espa%C3%A7o.jpeg" alt="Interior do Restaurante Istanbul" loading="lazy"></div>
+    <div class="espaco-4-item"><img src="images/espa%C3%A7o2.jpeg" alt="Salão do Restaurante" loading="lazy"></div>
+    <div class="espaco-4-item"><img src="images/espa%C3%A7o3.jpeg" alt="Mesas e Cadeiras" loading="lazy"></div>
+    <div class="espaco-4-item"><img src="images/espa%C3%A7o4.jpeg" alt="Decoração Turca" loading="lazy"></div>
+  </div>
+  <div style="text-align:center;margin-top:44px">
+    <a href="galeria.html" class="btn-outline">Ver Galeria Completa</a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="sobre-cta-section">
+  <h2>Pronto para Descobrir<br><span>o Restaurante Istanbul?</span></h2>
+  <p>Venha viver a experiência — autenticidade turca no coração de Luanda.</p>
+  <div class="sobre-cta-buttons">
+    <a href="menu.html" class="btn-primary">Ver o Menu &nbsp;→</a>
+    <a href="contacto.html" class="btn-outline">Como Chegar</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">Istan<span>bul</span></a>
+      <p>O melhor da gastronomia turca em Luanda. Pizzas artesanais, kebabs, grelhados e muito mais.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" aria-label="Facebook">f</a>
+        <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+        <a href="https://wa.me/244900000000" class="social-btn" aria-label="WhatsApp">✆</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="menu.html">Pizzas & Pide</a></li>
+        <li><a href="menu.html">Carnes</a></li>
+        <li><a href="menu.html">Grelhados</a></li>
+        <li><a href="menu.html">Kebab</a></li>
+        <li><a href="menu.html">Sobremesas</a></li>
+        <li><a href="menu.html">Bebidas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Restaurante</h4>
+      <ul>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html">Horário</a></li>
+        <li><a href="contacto.html">Localização</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+244900000000">+244 900 000 000</a></li>
+        <li><a href="https://wa.me/244900000000" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:geral@restaurante-istanbul.ao">Email</a></li>
+        <li><a href="contacto.html">Av. 21 de Janeiro, Luanda</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <p>© 2025 Restaurante <span class="gold">Istanbul</span>. Todos os direitos reservados.</p>
+    <p>🇹🇷 Gastronomia Turca · 🇦🇴 Luanda, Angola</p>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">▲</button>
+
+<script>
+const burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu'),overlay=document.getElementById('mobileOverlay');
+burger.addEventListener('click',()=>{const o=mobileMenu.classList.toggle('open');overlay.classList.toggle('open',o);burger.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';});
+function closeMobile(){mobileMenu.classList.remove('open');overlay.classList.remove('open');burger.classList.remove('open');document.body.style.overflow='';}
+let lastY=0;
+const navbar=document.getElementById('navbar'),progressBar=document.getElementById('navProgress'),backTop=document.getElementById('back-top');
+window.addEventListener('scroll',()=>{const y=window.scrollY,total=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(y/total*100)+'%';if(y>lastY&&y>100)navbar.classList.add('hidden-nav');else navbar.classList.remove('hidden-nav');lastY=y;backTop.classList.toggle('visible',y>400);},{passive:true});
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.fade-up').forEach(el=>io.observe(el));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobile();});
+</script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeria – Restaurante Istanbul</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="gallery-body">
+
+<div class="ribbon">
+  <span class="ribbon-dot"></span>
+  🍕 Faça o seu pedido no restaurante &nbsp;·&nbsp; <strong>Av. 21 de Janeiro, Luanda</strong> &nbsp;·&nbsp; Aberto todos os dias
+  <span class="ribbon-dot"></span>
+</div>
+
+<nav id="navbar">
+  <div class="nav-progress" id="navProgress"></div>
+  <a href="index.html" class="nav-logo">Istan<span>bul</span></a>
+  <ul class="nav-links">
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galeria.html" class="active-link">Galeria</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="contacto.html" class="nav-cta">Localização</a></li>
+  </ul>
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-logo">Istan<span>bul</span></div>
+  <a href="sobre.html" onclick="closeMobile()">Sobre</a>
+  <a href="menu.html" onclick="closeMobile()">Menu</a>
+  <a href="galeria.html" onclick="closeMobile()">Galeria</a>
+  <a href="contacto.html" onclick="closeMobile()">Contacto</a>
+  <div class="mobile-menu-cta-wrap">
+    <a href="contacto.html" class="mobile-menu-cta" onclick="closeMobile()">📍 Localização</a>
+  </div>
+</div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg" style="background-image:url('images/espa%C3%A7o.jpeg')"></div>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <span class="page-hero-tag">Restaurante Istanbul</span>
+    <h1>Nossa <span>Galeria</span></h1>
+    <p class="breadcrumb"><a href="index.html">Início</a><span>/</span>Galeria</p>
+  </div>
+</div>
+
+<!-- O NOSSO ESPAÇO — DESTAQUE -->
+<section id="espaco-destaque" class="dark-section" style="background:var(--dark2);">
+  <div class="section-header">
+    <span class="section-tag">O Nosso Espaço</span>
+    <h2 class="section-title">Uma <span class="gold">Atmosfera</span> Única</h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">Descubra o ambiente acolhedor do Restaurante Istanbul, onde cada refeição é uma viagem à Turquia.</p>
+  </div>
+  <div class="espaco-hero-grid">
+    <div class="espaco-hero-item large" onclick="openLightboxEspaco(0)">
+      <img src="images/espa%C3%A7o.jpeg" alt="Interior do Restaurante Istanbul" loading="lazy">
+      <div class="espaco-item-overlay"><span>Interior Principal</span></div>
+    </div>
+    <div class="espaco-hero-item" onclick="openLightboxEspaco(1)">
+      <img src="images/espa%C3%A7o2.jpeg" alt="Salão do Restaurante" loading="lazy">
+      <div class="espaco-item-overlay"><span>Salão</span></div>
+    </div>
+    <div class="espaco-hero-item" onclick="openLightboxEspaco(2)">
+      <img src="images/espa%C3%A7o3.jpeg" alt="Mesas do Restaurante" loading="lazy">
+      <div class="espaco-item-overlay"><span>Área de Mesas</span></div>
+    </div>
+  </div>
+  <div class="espaco-4-full" onclick="openLightboxEspaco(3)">
+    <img src="images/espa%C3%A7o4.jpeg" alt="Decoração do Restaurante" loading="lazy">
+  </div>
+</section>
+
+<!-- GALERIA DE PRATOS -->
+<section id="galeria-pratos">
+  <div class="section-header">
+    <span class="section-tag">Os Nossos Pratos</span>
+    <h2 class="section-title" style="color:var(--white)">Gastronomia <span class="gold">em Imagens</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc" style="color:rgba(255,255,255,.48)">Uma seleção visual dos nossos melhores pratos — autenticidade turca em cada fotografia.</p>
+  </div>
+
+  <!-- Filter -->
+  <div class="gallery-filter-bar">
+    <button class="filter-btn active" onclick="filterGallery('all',this)">Tudo</button>
+    <button class="filter-btn" onclick="filterGallery('pizzas',this)">🍕 Pizzas</button>
+    <button class="filter-btn" onclick="filterGallery('pratos',this)">🥩 Pratos</button>
+  </div>
+
+  <div class="gallery-masonry" id="galleryGrid">
+    <div class="gallery-item" data-cat="pizzas" onclick="openLightboxFood(0)">
+      <img src="images/Pizza%20margarita.jpg" alt="Pizza Margherita" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(1)">
+      <img src="images/1.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pizzas" onclick="openLightboxFood(2)">
+      <img src="images/Pizza%20pepperoni.jpg" alt="Pizza Pepperoni" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(3)">
+      <img src="images/2.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(4)">
+      <img src="images/3.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pizzas" onclick="openLightboxFood(5)">
+      <img src="images/Pizza%20Quatro%20Queijos.jpg" alt="Pizza Quatro Queijos" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(6)">
+      <img src="images/4.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(7)">
+      <img src="images/5.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pizzas" onclick="openLightboxFood(8)">
+      <img src="images/Pizza%20Frango%20Especial.jpg" alt="Pizza Frango Especial" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(9)">
+      <img src="images/6.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(10)">
+      <img src="images/7.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(11)">
+      <img src="images/8.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(12)">
+      <img src="images/9.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(13)">
+      <img src="images/10.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(14)">
+      <img src="images/11.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(15)">
+      <img src="images/12.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(16)">
+      <img src="images/13.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(17)">
+      <img src="images/14.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(18)">
+      <img src="images/15.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(19)">
+      <img src="images/16.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(20)">
+      <img src="images/17.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(21)">
+      <img src="images/18.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(22)">
+      <img src="images/19.jpeg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+    <div class="gallery-item" data-cat="pratos" onclick="openLightboxFood(23)">
+      <img src="images/pranjall-kumar-DgY-LbtESNw-unsplash.jpg" alt="Prato do Restaurante" loading="lazy">
+      <div class="gallery-item-overlay"><span class="zoom-icon">+</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div id="lightbox">
+  <button class="lb-close" onclick="closeLightbox()">✕</button>
+  <button class="lb-nav lb-prev" onclick="lbNav(-1)">‹</button>
+  <img id="lbImg" src="" alt="Imagem do Restaurante Istanbul">
+  <button class="lb-nav lb-next" onclick="lbNav(1)">›</button>
+  <div class="lb-counter" id="lbCounter"></div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">Istan<span>bul</span></a>
+      <p>O melhor da gastronomia turca em Luanda. Uma experiência autêntica no coração de Angola.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">f</a>
+        <a href="#" class="social-btn">ig</a>
+        <a href="https://wa.me/244900000000" class="social-btn">✆</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="menu.html">Pizzas & Pide</a></li>
+        <li><a href="menu.html">Carnes</a></li>
+        <li><a href="menu.html">Grelhados</a></li>
+        <li><a href="menu.html">Kebab</a></li>
+        <li><a href="menu.html">Sobremesas</a></li>
+        <li><a href="menu.html">Bebidas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Restaurante</h4>
+      <ul>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html">Localização</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+244900000000">+244 900 000 000</a></li>
+        <li><a href="https://wa.me/244900000000" target="_blank">WhatsApp</a></li>
+        <li><a href="contacto.html">Av. 21 de Janeiro, Luanda</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <p>© 2025 Restaurante <span class="gold">Istanbul</span>. Todos os direitos reservados.</p>
+    <p>🇹🇷 Gastronomia Turca · 🇦🇴 Luanda, Angola</p>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">▲</button>
+
+<script>
+const burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu'),overlay=document.getElementById('mobileOverlay');
+burger.addEventListener('click',()=>{const o=mobileMenu.classList.toggle('open');overlay.classList.toggle('open',o);burger.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';});
+function closeMobile(){mobileMenu.classList.remove('open');overlay.classList.remove('open');burger.classList.remove('open');document.body.style.overflow='';}
+
+let lastY=0;
+const navbar=document.getElementById('navbar'),progressBar=document.getElementById('navProgress'),backTop=document.getElementById('back-top');
+window.addEventListener('scroll',()=>{const y=window.scrollY,total=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(y/total*100)+'%';if(y>lastY&&y>100)navbar.classList.add('hidden-nav');else navbar.classList.remove('hidden-nav');lastY=y;backTop.classList.toggle('visible',y>400);},{passive:true});
+
+// Gallery filter
+function filterGallery(cat,btn){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.gallery-item').forEach(item=>{
+    if(cat==='all'||item.dataset.cat===cat){item.style.display='';item.style.animation='fadeInUp .4s ease';}
+    else item.style.display='none';
+  });
+}
+
+// Lightbox — espaço images
+const espacoImgs=['images/espa%C3%A7o.jpeg','images/espa%C3%A7o2.jpeg','images/espa%C3%A7o3.jpeg','images/espa%C3%A7o4.jpeg'];
+const foodImgs=['images/Pizza%20margarita.jpg','images/1.jpeg','images/Pizza%20pepperoni.jpg','images/2.jpeg','images/3.jpeg','images/Pizza%20Quatro%20Queijos.jpg','images/4.jpeg','images/5.jpeg','images/Pizza%20Frango%20Especial.jpg','images/6.jpeg','images/7.jpeg','images/8.jpeg','images/9.jpeg','images/10.jpeg','images/11.jpeg','images/12.jpeg','images/13.jpeg','images/14.jpeg','images/15.jpeg','images/16.jpeg','images/17.jpeg','images/18.jpeg','images/19.jpeg','images/pranjall-kumar-DgY-LbtESNw-unsplash.jpg'];
+let lbImages=[],lbCur=0;
+
+function openLightboxEspaco(idx){lbImages=espacoImgs;lbCur=idx;showLb();}
+function openLightboxFood(idx){lbImages=foodImgs;lbCur=idx;showLb();}
+
+function showLb(){
+  document.getElementById('lbImg').src=lbImages[lbCur];
+  document.getElementById('lbCounter').textContent=(lbCur+1)+' / '+lbImages.length;
+  document.getElementById('lightbox').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeLightbox(){document.getElementById('lightbox').classList.remove('open');document.body.style.overflow='';}
+function lbNav(dir){lbCur=(lbCur+dir+lbImages.length)%lbImages.length;showLb();}
+
+document.getElementById('lightbox').addEventListener('click',function(e){if(e.target===this)closeLightbox();});
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){if(document.getElementById('lightbox').classList.contains('open'))closeLightbox();else closeMobile();}
+  if(e.key==='ArrowLeft')lbNav(-1);
+  if(e.key==='ArrowRight')lbNav(1);
+});
+</script>
+</body>
+</html>

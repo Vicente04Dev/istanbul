@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurante Istanbul – Gastronomia Turca em Luanda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="preloader">
+  <div class="pre-logo">Istan<span>bul</span></div>
+  <div class="pre-sub">Gastronomia Turca em Luanda</div>
+  <div class="pre-bar"></div>
+</div>
+
+<div class="ribbon">
+  <span class="ribbon-dot"></span>
+  🍕 Faça o seu pedido no restaurante &nbsp;·&nbsp; <strong>Av. 21 de Janeiro, Luanda</strong> &nbsp;·&nbsp; Aberto todos os dias
+  <span class="ribbon-dot"></span>
+</div>
+
+<nav id="navbar">
+  <div class="nav-progress" id="navProgress"></div>
+  <a href="index.html" class="nav-logo">Istan<span>bul</span></a>
+  <ul class="nav-links">
+    <li><a href="sobre.html">Sobre</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="galeria.html">Galeria</a></li>
+    <li><a href="contacto.html">Contacto</a></li>
+    <li><a href="contacto.html" class="nav-cta">Localização</a></li>
+  </ul>
+  <div class="burger" id="burger"><span></span><span></span><span></span></div>
+</nav>
+
+<div class="mobile-overlay" id="mobileOverlay" onclick="closeMobile()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-menu-logo">Istan<span>bul</span></div>
+  <a href="sobre.html" onclick="closeMobile()">Sobre</a>
+  <a href="menu.html" onclick="closeMobile()">Menu</a>
+  <a href="galeria.html" onclick="closeMobile()">Galeria</a>
+  <a href="contacto.html" onclick="closeMobile()">Contacto</a>
+  <div class="mobile-menu-cta-wrap">
+    <a href="contacto.html" class="mobile-menu-cta" onclick="closeMobile()">📍 Localização</a>
+  </div>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-slideshow">
+    <div class="hero-slide" style="background-image:url('images/background.jpeg')"></div>
+    <div class="hero-slide" style="background-image:url('images/background2.jpeg')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-badge"><span class="hero-badge-dot"></span>Gastronomia Turca em Luanda</div>
+    <h1 class="hero-title">Restaurante<br><span class="highlight">Istanbul</span></h1>
+    <p class="hero-subtitle">Sabores Autênticos da Turquia</p>
+    <div class="hero-divider">
+      <span class="hero-divider-line"></span>
+      <span class="hero-divider-diamond">◆</span>
+      <span class="hero-divider-line"></span>
+    </div>
+    <div class="hero-buttons">
+      <a href="menu.html" class="btn-primary">Ver o Menu &nbsp;→</a>
+      <a href="contacto.html" class="btn-outline">Como Chegar</a>
+    </div>
+  </div>
+  <div class="hero-stats-bar">
+    <div class="hero-stat"><span class="hero-stat-num">15+</span><span class="hero-stat-lbl">Anos de Tradição</span></div>
+    <div class="hero-stat"><span class="hero-stat-num">50+</span><span class="hero-stat-lbl">Pratos no Menu</span></div>
+    <div class="hero-stat"><span class="hero-stat-num">★ 4.9</span><span class="hero-stat-lbl">Avaliação Média</span></div>
+    <div class="hero-stat"><span class="hero-stat-num">100%</span><span class="hero-stat-lbl">Ingredientes Frescos</span></div>
+  </div>
+  <div class="slide-dots" id="slideDots"></div>
+  <div class="hero-scroll" onclick="document.getElementById('sobre-preview').scrollIntoView({behavior:'smooth'})">
+    <span class="hero-scroll-label">Scroll</span>
+    <div class="scroll-mouse"><div class="scroll-dot-inner"></div></div>
+  </div>
+</section>
+
+<!-- SOBRE PREVIEW -->
+<section id="sobre-preview" class="dark-section" style="background:var(--dark3);position:relative;overflow:hidden;padding-bottom:4px;">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse 80% 50% at 15% 50%,rgba(200,16,46,.07) 0%,transparent 70%),radial-gradient(ellipse 60% 40% at 85% 50%,rgba(245,197,24,.04) 0%,transparent 70%);pointer-events:none;"></div>
+  <div class="section-header">
+    <span class="section-tag">Quem Somos</span>
+    <h2 class="section-title">Uma Experiência <span class="gold">Única</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">O Restaurante Istanbul traz para Luanda os mais autênticos sabores da gastronomia turca, com destaque para as nossas pizzas artesanais e pratos tradicionais preparados com ingredientes frescos.</p>
+  </div>
+  <div class="about-grid">
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🍕</div>
+      <h3>Pizza Artesanal</h3>
+      <p>Pizzas preparadas com massa fresca e ingredientes selecionados, o nosso prato de eleição.</p>
+    </div>
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🌙</div>
+      <h3>Culinária Turca</h3>
+      <p>Receitas tradicionais turcas adaptadas ao paladar angolano, com especiarias aromáticas.</p>
+    </div>
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🏆</div>
+      <h3>Qualidade Premium</h3>
+      <p>Ingredientes frescos, selecionados diariamente para garantir o melhor sabor em cada prato.</p>
+    </div>
+    <div class="about-card fade-up">
+      <div class="about-icon-wrap">🏠</div>
+      <h3>Ambiente Acolhedor</h3>
+      <p>Um espaço elegante e confortável no coração de Luanda, perfeito para toda a família.</p>
+    </div>
+  </div>
+  <div class="espaco-wrapper">
+    <div class="espaco-left"><img src="images/espa%C3%A7o.jpeg" alt="Interior do Restaurante Istanbul" loading="lazy"></div>
+    <div class="espaco-right-col">
+      <div class="espaco-item"><img src="images/espa%C3%A7o2.jpeg" alt="Salão do Restaurante" loading="lazy"></div>
+      <div class="espaco-item"><img src="images/espa%C3%A7o3.jpeg" alt="Mesas do Restaurante" loading="lazy"></div>
+      <div class="espaco-item"><img src="images/espa%C3%A7o4.jpeg" alt="Decoração do Restaurante" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- DESTAQUES DO MENU -->
+<section id="menu-destaques">
+  <div class="section-header">
+    <span class="section-tag">O Nosso Menu</span>
+    <h2 class="section-title">Destaques da <span class="gold">Casa</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">Uma seleção dos pratos mais amados pelos nossos clientes — pizzas artesanais e sabores turcos preparados com amor.</p>
+  </div>
+  <div class="destaques-grid">
+    <div class="destaque-card fade-up">
+      <div class="destaque-img-wrap">
+        <img src="images/Pizza%20margarita.jpg" alt="Pizza Margherita" loading="lazy">
+        <span class="destaque-tag">⭐ Mais Pedida</span>
+        <div class="destaque-overlay"><span class="destaque-overlay-cta">Ver no Menu →</span></div>
+      </div>
+      <div class="destaque-body">
+        <h3>Pizza Margherita</h3>
+        <p>Molho de tomate, mozzarella fresca e manjericão. A clássica italiana no coração de Luanda.</p>
+        <div class="destaque-footer"><span class="destaque-price"><small>a partir de</small>3.500 Kz</span></div>
+      </div>
+    </div>
+    <div class="destaque-card fade-up">
+      <div class="destaque-img-wrap">
+        <img src="images/Pizza%20pepperoni.jpg" alt="Pizza Pepperoni" loading="lazy">
+        <span class="destaque-tag">🌶️ Picante</span>
+        <div class="destaque-overlay"><span class="destaque-overlay-cta">Ver no Menu →</span></div>
+      </div>
+      <div class="destaque-body">
+        <h3>Pizza Pepperoni</h3>
+        <p>Generosa camada de pepperoni fatiado, queijo derretido e molho de tomate especial da casa.</p>
+        <div class="destaque-footer"><span class="destaque-price"><small>a partir de</small>4.000 Kz</span></div>
+      </div>
+    </div>
+    <div class="destaque-card fade-up">
+      <div class="destaque-img-wrap">
+        <img src="images/Pizza%20Quatro%20Queijos.jpg" alt="Pizza Quatro Queijos" loading="lazy">
+        <span class="destaque-tag">🧀 Especial</span>
+        <div class="destaque-overlay"><span class="destaque-overlay-cta">Ver no Menu →</span></div>
+      </div>
+      <div class="destaque-body">
+        <h3>Pizza Quatro Queijos</h3>
+        <p>Mozzarella, gorgonzola, parmesão e emmental sobre molho branco cremoso.</p>
+        <div class="destaque-footer"><span class="destaque-price"><small>a partir de</small>4.500 Kz</span></div>
+      </div>
+    </div>
+    <div class="destaque-card fade-up">
+      <div class="destaque-img-wrap">
+        <img src="images/Pizza%20Frango%20Especial.jpg" alt="Pizza Frango Especial" loading="lazy">
+        <span class="destaque-tag">🍗 Favorito</span>
+        <div class="destaque-overlay"><span class="destaque-overlay-cta">Ver no Menu →</span></div>
+      </div>
+      <div class="destaque-body">
+        <h3>Pizza Frango Especial</h3>
+        <p>Frango grelhado desfiado, cogumelos, pimentão e azeitonas com molho da casa.</p>
+        <div class="destaque-footer"><span class="destaque-price"><small>a partir de</small>4.200 Kz</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="destaques-cta">
+    <a href="menu.html" class="btn-primary">Ver Menu Completo &nbsp;→</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats">
+  <div class="stats-grid">
+    <div class="stat-block fade-up">
+      <span class="stat-block-icon">🍕</span>
+      <span class="stat-block-num" data-target="50">0</span>
+      <span class="stat-block-label">Pratos no Menu</span>
+    </div>
+    <div class="stat-block fade-up">
+      <span class="stat-block-icon">⭐</span>
+      <span class="stat-block-num" data-target="15">0</span>
+      <span class="stat-block-label">Anos de Tradição</span>
+    </div>
+    <div class="stat-block fade-up">
+      <span class="stat-block-icon">😊</span>
+      <span class="stat-block-num" data-target="5000">0</span>
+      <span class="stat-block-label">Clientes Satisfeitos</span>
+    </div>
+    <div class="stat-block fade-up">
+      <span class="stat-block-icon">🇹🇷</span>
+      <span class="stat-block-num" data-target="100">0</span>
+      <span class="stat-block-label">% Autêntico</span>
+    </div>
+  </div>
+</section>
+
+<!-- TESTEMUNHOS -->
+<section id="testemunhos">
+  <div class="section-header">
+    <span class="section-tag">O Que Dizem</span>
+    <h2 class="section-title">Os Nossos <span class="gold">Clientes</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+    <p class="section-desc">A opinião dos nossos clientes é o nosso maior orgulho e motivação diária.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testimonial-card fade-up">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">A melhor pizza que já comi em Luanda! O ambiente é incrível, parece que estamos realmente na Turquia. O serviço é impecável e os preços são justos. Já voltei várias vezes.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">A</div>
+        <div><div class="author-name">Ana Ferreira</div><div class="author-sub">Cliente desde 2022</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card fade-up">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">O Döner Kebab é autêntico a 100%! Lembra o que comia em Istanbul. O Baklava de sobremesa é de outro nível. Recomendo vivamente a toda a gente.</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">M</div>
+        <div><div class="author-name">Miguel Santos</div><div class="author-sub">Cliente desde 2021</div></div>
+      </div>
+    </div>
+    <div class="testimonial-card fade-up">
+      <div class="testimonial-quote">"</div>
+      <div class="testimonial-stars">★★★★★</div>
+      <p class="testimonial-text">Trouxe a família toda e ficámos todos apaixonados. A Pizza Quatro Queijos e o Churrasco Misto são imperdíveis. O espaço é bonito e acolhedor. Voltaremos com certeza!</p>
+      <div class="testimonial-author">
+        <div class="author-avatar">C</div>
+        <div><div class="author-name">Carlos Mendes</div><div class="author-sub">Cliente desde 2023</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section id="cta-banner">
+  <div class="cta-inner">
+    <h2>Uma Viagem à Turquia<br><span>no Coração de Luanda</span></h2>
+    <p>Venha descobrir a riqueza da gastronomia turca — autêntica, aromática e inesquecível.</p>
+    <div class="cta-buttons">
+      <a href="menu.html" class="btn-primary">Ver o Menu</a>
+      <a href="galeria.html" class="btn-outline-white">Ver a Galeria</a>
+    </div>
+  </div>
+</section>
+
+<!-- MINI CONTACTO -->
+<section id="mini-contacto" class="dark-section">
+  <div class="section-header">
+    <span class="section-tag">Encontre-nos</span>
+    <h2 class="section-title">Visite-nos em <span class="gold">Luanda</span></h2>
+    <div class="section-divider"><div class="dot"></div></div>
+  </div>
+  <div class="mini-contact-grid">
+    <div class="mini-contact-card fade-up">
+      <div class="mini-contact-icon">📍</div>
+      <h4>Localização</h4>
+      <p>Av. 21 de Janeiro<br>Luanda, Angola</p>
+    </div>
+    <div class="mini-contact-card fade-up">
+      <div class="mini-contact-icon">⏰</div>
+      <h4>Horário</h4>
+      <p>Seg – Sex: 11h – 23h<br>Sáb: 11h – 00h<br>Dom: 12h – 23h</p>
+    </div>
+    <div class="mini-contact-card fade-up">
+      <div class="mini-contact-icon">📞</div>
+      <h4>Contacto</h4>
+      <a href="tel:+244900000000">+244 900 000 000</a>
+      <a href="https://wa.me/244900000000" target="_blank" style="font-size:.75rem;color:rgba(255,255,255,.3);margin-top:4px">WhatsApp disponível</a>
+    </div>
+  </div>
+  <div class="mini-contact-cta">
+    <a href="contacto.html" class="btn-outline">Ver Mapa & Contactos</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo-link">Istan<span>bul</span></a>
+      <p>O melhor da gastronomia turca em Luanda. Pizzas artesanais, kebabs, grelhados e muito mais. Uma experiência autêntica no coração de Angola.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn" aria-label="Facebook">f</a>
+        <a href="#" class="social-btn" aria-label="Instagram">ig</a>
+        <a href="https://wa.me/244900000000" class="social-btn" aria-label="WhatsApp">✆</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="menu.html">Pizzas & Pide</a></li>
+        <li><a href="menu.html">Carnes</a></li>
+        <li><a href="menu.html">Grelhados</a></li>
+        <li><a href="menu.html">Kebab</a></li>
+        <li><a href="menu.html">Sobremesas</a></li>
+        <li><a href="menu.html">Bebidas</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Restaurante</h4>
+      <ul>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+        <li><a href="galeria.html">Galeria</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html">Horário</a></li>
+        <li><a href="contacto.html">Localização</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="tel:+244900000000">+244 900 000 000</a></li>
+        <li><a href="https://wa.me/244900000000" target="_blank">WhatsApp</a></li>
+        <li><a href="mailto:geral@restaurante-istanbul.ao">Email</a></li>
+        <li><a href="contacto.html">Av. 21 de Janeiro, Luanda</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-divider"></div>
+  <div class="footer-bottom">
+    <p>© 2025 Restaurante <span class="gold">Istanbul</span>. Todos os direitos reservados.</p>
+    <p>🇹🇷 Gastronomia Turca · 🇦🇴 Luanda, Angola</p>
+  </div>
+</footer>
+
+<button id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Voltar ao topo">▲</button>
+
+<script>
+window.addEventListener('load',()=>setTimeout(()=>document.getElementById('preloader').classList.add('hidden'),1400));
+
+const burger=document.getElementById('burger'),mobileMenu=document.getElementById('mobileMenu'),overlay=document.getElementById('mobileOverlay');
+burger.addEventListener('click',()=>{const o=mobileMenu.classList.toggle('open');overlay.classList.toggle('open',o);burger.classList.toggle('open',o);document.body.style.overflow=o?'hidden':'';});
+function closeMobile(){mobileMenu.classList.remove('open');overlay.classList.remove('open');burger.classList.remove('open');document.body.style.overflow='';}
+
+// Slideshow
+const slides=document.querySelectorAll('.hero-slide'),dotsWrap=document.getElementById('slideDots');
+let cur=0;
+slides.forEach((_,i)=>{const d=document.createElement('div');d.className='slide-dot'+(i===0?' active':'');d.addEventListener('click',()=>goSlide(i));dotsWrap.appendChild(d);});
+function goSlide(i){slides[cur].classList.remove('active');document.querySelectorAll('.slide-dot')[cur].classList.remove('active');cur=i;slides[cur].classList.add('active');document.querySelectorAll('.slide-dot')[cur].classList.add('active');}
+slides[0].classList.add('active');
+setInterval(()=>goSlide((cur+1)%slides.length),6000);
+
+// Scroll
+let lastY=0;
+const navbar=document.getElementById('navbar'),progressBar=document.getElementById('navProgress'),backTop=document.getElementById('back-top');
+window.addEventListener('scroll',()=>{const y=window.scrollY,total=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(y/total*100)+'%';if(y>lastY&&y>100)navbar.classList.add('hidden-nav');else navbar.classList.remove('hidden-nav');lastY=y;backTop.classList.toggle('visible',y>500);},{passive:true});
+
+// Intersection observer: fade-up + counter
+const io=new IntersectionObserver(entries=>{entries.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('visible');const n=e.target.querySelector('.stat-block-num[data-target]');if(n){const t=+n.dataset.target,dur=1800,inc=t/60;let c=0;const timer=setInterval(()=>{c=Math.min(c+inc,t);n.textContent=Math.floor(c).toLocaleString('pt')+(t<1000?'+':'');if(c>=t){n.textContent=t.toLocaleString('pt')+(t<1000?'+':'');clearInterval(timer);}},dur/60);}io.unobserve(e.target);});},{threshold:.15});
+document.querySelectorAll('.fade-up,.stat-block').forEach(el=>io.observe(el));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMobile();});
+</script>
+</body>
+</html>
